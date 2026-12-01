@@ -10,7 +10,7 @@ const isWin = process.platform === "win32";
 const SKILLS = [
   { name: "find-skills",   args: ["vercel-labs/skills", "--skill", "find-skills"] },
   { name: "ponytail",      args: ["DietrichGebert/ponytail", "--skill", "ponytail"] },
-  { name: "context7-mcp",  args: ["upstash/context7", "--skill", "context7-mcp"] },
+  { name: "find-docs",     args: ["upstash/context7", "--skill", "find-docs"] },
   { name: "emil-design-eng + animation skills (Emil Kowalski)", args: ["emilkowalski/skills", "--skill", "*"] },
 ];
 

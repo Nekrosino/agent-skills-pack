@@ -20,11 +20,11 @@ Goal: install the skill pack on the user's machine. Do exactly this.
 |------|--------|--------|
 | find-skills | vercel-labs/skills | `npx skills add` (global) |
 | ponytail | DietrichGebert/ponytail | `npx skills add` (global) |
-| context7-mcp (skill) | upstash/context7 | `npx skills add` (global) |
+| find-docs (Context7 CLI, no MCP) | upstash/context7 | `npx skills add` (global) |
 | Emil Kowalski design skills (emil-design-eng, animate, gestures, ...) | emilkowalski/skills | `npx skills add` (global) |
 | caveman | JuliusBrussee/caveman | Claude Code plugin |
 | ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | Claude Code plugin |
 
 ## Notes
-- The context7 skill only guides usage. Fetching docs needs the Context7 MCP server connected and authenticated (`/mcp` in Claude Code).
+- Docs lookup uses the Context7 CLI through the `find-docs` skill (`npx ctx7@latest`). No MCP server is used or needed.
 - Installer is idempotent; rerun to update. Third-party skills are fetched from their own repos, not vendored here. Review them before trusting.

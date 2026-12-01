@@ -18,7 +18,7 @@ General working rules for agents. Copy this file to the location the user names.
 ## Workflow
 
 1. Read the request. If anything is unclear or unknown, stop and ask. Never guess.
-2. For any feature work, use the `find-skills` skill first to check whether a skill already covers it, then use Context7 (the `context7-mcp` skill) to fetch current library documentation before writing code.
+2. For any feature work, use the `find-skills` skill first to check whether a skill already covers it, then use the `find-docs` skill (Context7 CLI via `npx ctx7@latest`, no MCP) to fetch current library documentation before writing code.
 3. Propose the plan and the solution options to the user.
 4. Implement only after the approach is agreed, or when the decision is small (see below).
 5. Report outcomes faithfully. If something failed or was skipped, say so.
@@ -62,4 +62,4 @@ General working rules for agents. Copy this file to the location the user names.
 
 ## Skills expected to be installed
 
-caveman, ponytail, context7-mcp, find-skills, ui-ux-pro-max, emil-design-eng. Install them with `node bin/install.mjs` from this repo (see `AGENTS.md`).
+caveman, ponytail, find-docs, find-skills, ui-ux-pro-max, emil-design-eng. Install them with `node bin/install.mjs` from this repo (see `AGENTS.md`).
