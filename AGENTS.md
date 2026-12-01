@@ -10,8 +10,9 @@ Goal: install the skill pack on the user's machine. Do exactly this.
    node bin/install.mjs
    ```
    Use `--dry-run` first if the user wants to preview. Use `--skip-plugins` if the `claude` CLI is unavailable.
-3. Report which items succeeded and which failed. Do not claim success if the script exited non-zero.
-4. Tell the user to restart the agent session so new skills load.
+3. Ask the user, with `AskUserQuestion`, which folder `CLAUDE.md` and the agent docs should go in. Never assume a folder. Copy `CLAUDE.md` from this repo into the folder the user chose, creating the folder only after the user confirms. If a `CLAUDE.md` already exists there, show the user and ask before overwriting.
+4. Report which items succeeded and which failed. Do not claim success if the script exited non-zero.
+5. Tell the user to restart the agent session so new skills load.
 
 ## What gets installed
 
