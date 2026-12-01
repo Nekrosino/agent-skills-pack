@@ -1,0 +1,10 @@
+{
+  "name": "agent-skills-pack",
+  "version": "1.0.0",
+  "description": "One-command installer for a curated set of agent skills: caveman, ponytail, context7, find-skills, ui-ux-pro-max, Emil Kowalski design skills.",
+  "bin": { "agent-skills-pack": "bin/install.mjs" },
+  "scripts": { "install-skills": "node bin/install.mjs" },
+  "files": ["bin", "AGENTS.md", "README.md"],
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
